@@ -1,5 +1,7 @@
-````md
 # YoutubeDesktopByNiko
+
+[Русский README](README.ru.md)
+
 
 Minimalistic YouTube desktop client for Windows using WebView2 with:
 - persistent profile
@@ -27,7 +29,7 @@ The application stores a separate WebView2 profile inside:
 
 ```text
 %LOCALAPPDATA%\YouTubeDesktopProfile
-````
+```
 
 This preserves:
 
@@ -278,5 +280,3 @@ GitHub:
 Telegram:
 [https://t.me/niko_973](https://t.me/niko_973)
 
-```
-```
